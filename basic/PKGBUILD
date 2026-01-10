@@ -127,6 +127,7 @@ depends=(
 	ninja
  	meson
 	python
+	uv
 	python-pip
 	python-pipx
 	python-pyaml

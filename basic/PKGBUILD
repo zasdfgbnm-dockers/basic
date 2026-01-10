@@ -140,6 +140,7 @@ depends=(
  	python-redis
  	python-faker
  	python-docker
+	python-poetry
   	meson-python
 	jupyter-notebook
 	cmake

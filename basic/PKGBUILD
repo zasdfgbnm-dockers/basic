@@ -160,7 +160,6 @@ depends=(
 
 	# AI
 	claude-code
-	openclaw-git
 )
 
 source=(basic.conf dockersh gen_boot locale.gen bbr.conf nvidia.conf gen_boot_docker)
